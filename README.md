@@ -5,7 +5,7 @@ Ankara, Turkey · from Adıyaman
 
 ---
 
-## About
+<!--## About
 
 Third-year physics student specializing in **quantum optics**, **optics and photonics**, **condensed matter** and defense applications of those technologies. I build independent research tools and simulations — working without lab access using Python, QuTiP, and local AI pipelines.
 
@@ -13,7 +13,7 @@ My approach: concrete physical intuition first, formalism second.
 
 ---
 
-<!-- ## Research Interests
+ ## Research Interests
 
 - Quantum illumination & quantum radar theory
 - Quantum sensing for defense applications
@@ -45,7 +45,7 @@ My approach: concrete physical intuition first, formalism second.
 - Neutrino defense applications: passive antineutrino flux detection, atmospheric neutrino navigation via MSW effect
 - Local LLM pipeline architecture for scientific literature retrieval
 You can write multiple lines here.
--->
+
 ---
 
 ## Honors & Awards
@@ -55,7 +55,7 @@ You can write multiple lines here.
 
 ---
 
-## Education
+-->## Education
 
 **B.Sc. Physics** · ODTÜ (Middle East Technical University) · 2022 – Present  
 Coursework: Quantum Mechanics · Laser Applications · Condensed Matter Physics · Optical System Design · Computational Physics
@@ -65,5 +65,6 @@ Coursework: Quantum Mechanics · Laser Applications · Condensed Matter Physics 
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/yusuf-berat-ate%C5%9F-71311a378/)
-- [HuggingFace](https://huggingface.co/Fyzkba)
+<!--- [HuggingFace](https://huggingface.co/Fyzkba)
+-->
 - 📧 Contact via mail
