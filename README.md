@@ -31,7 +31,7 @@ A local research-literature retrieval system.
 
 ---
 
-### [Optics](https://github.com/yusufberatates/Optics)
+### [Lens-autofocus-system](https://github.com/yusufberatates/Lens-autofocus-system)
 Experiments in computational optics and image-based focus measurement.
 
 - Optical modeling scripts.
@@ -49,7 +49,7 @@ A native Windows video wallpaper application using Windows graphics and multimed
 
 `C++` · `Win32` · `Direct3D 11` · `Media Foundation`
 
-### [Notify](https://github.com/yusufberatates/notify)
+### [study-tracker](https://github.com/yusufberatates/study-tracker)
 A Windows-based study tracking and planning application.
 
 `PowerShell` · `C#` · `Windows Forms`
