@@ -1,70 +1,69 @@
+<div align="center">
+
 # Yusuf Berat Ateş
 
-**Physics Undergraduate · ODTÜ (Middle East Technical University)**  
-Ankara, Turkey · from Adıyaman
+**Physics Undergraduate · Middle East Technical University (ODTÜ)**  
+Optics & Photonics · Quantum Sensing · Scientific Computing
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yusuf-berat-a-71311a378)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Profile-yellow?style=flat-square&logo=huggingface)](https://huggingface.co/Fyzkba)
+[![Website](https://img.shields.io/badge/Website-Portfolio-333333?style=flat-square&logo=googlechrome)](https://yusufberatates.github.io)
+
+</div>
 
 ---
 
-<!--## About
+## 🔭 Research Interests
 
-Third-year physics student specializing in **quantum optics**, **optics and photonics**, **condensed matter** and defense applications of those technologies. I build independent research tools and simulations — working without lab access using Python, QuTiP, and local AI pipelines.
+Optics and photonics, quantum sensing, laser applications, and computational methods in physics.
 
-My approach: concrete physical intuition first, formalism second.
+## 🧪 Selected Projects
 
----
+### [Research RAG](https://github.com/yusufberatates/research-rag)
+A local research-literature retrieval system.
 
- ## Research Interests
+- PDF ingestion and academic paper organization.
+- Hierarchical document classification.
+- Hybrid retrieval combining vector search and BM25.
+- Retrieval-augmented question answering with source references.
 
-- Quantum illumination & quantum radar theory
-- Quantum sensing for defense applications
-- Entanglement-enhanced detection beyond classical limits
-- Neutrino-based passive sensing (reactor/submarine detection, jam-resistant navigation via MSW effect)
-
----
-
-## Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [`research_rag`](https://github.com/yusufberatates/research_rag) | Fully local offline RAG pipeline for quantum radar literature. 4-level hierarchical taxonomy, LLM-generated descriptors, RouterQueryEngine, ~2000 paper Tier 1 corpus target | Python · Ollama · Qdrant · LlamaIndex · nomic-embed-text |
-| Quantum Illumination Sim | QuTiP simulation of entanglement-enhanced target detection, modeling SNR advantage of TMSV states over coherent light | Python · QuTiP · matplotlib |
-| Lider Simülatörü | Political strategy simulation game set in Turkey | Flask · Leaflet.js |
+`Python` · `LlamaIndex` · `Qdrant` · `Ollama`
 
 ---
 
-## Technical Experience
+### [Optics](https://github.com/yusufberatates/Optics)
+Experiments in computational optics and image-based focus measurement.
 
-**Modern Physics Laboratory (PHYS307)**
-- Electron diffraction, Compton scattering, photoelectric effect, Franck-Hertz, Hall effect, Stefan-Boltzmann
+- Optical modeling scripts.
+- Image sharpness analysis using OpenCV.
+- Arduino serial communication experiments for autofocus development.
 
-**Optics & Laser Applications (PHYS426)**
-- Fabry-Perot interferometry, Sagnac effect, CARS, Raman scattering, surface plasmon resonance, mode-locking, polarization optics
-
-**Independent Research**
-- Quantum illumination using Qiskit and QuTiP; IBM Quantum roadmap
-- Neutrino defense applications: passive antineutrino flux detection, atmospheric neutrino navigation via MSW effect
-- Local LLM pipeline architecture for scientific literature retrieval
-You can write multiple lines here.
+`Python` · `OpenCV` · `C++` · `Arduino`
 
 ---
 
-## Honors & Awards
+## ⚙️ Other Engineering Projects
 
-- 🏆 TÜBİTAK 2205 Undergraduate Merit Scholarship (Sep 2022 – Present)
-- 🏆 TÜBİTAK 2204-A Regional Award (Aug 2021) — distance education research & YouTube lecture channel for underserved students
+### [Live Wallpaper](https://github.com/yusufberatates/live-wallpaper)
+A native Windows video wallpaper application using Windows graphics and multimedia APIs.
+
+`C++` · `Win32` · `Direct3D 11` · `Media Foundation`
+
+### [Notify](https://github.com/yusufberatates/notify)
+A Windows-based study tracking and planning application.
+
+`PowerShell` · `C#` · `Windows Forms`
 
 ---
 
--->## Education
+## 💻 Technical Interests
 
-**B.Sc. Physics** · ODTÜ (Middle East Technical University) · 2022 – Present  
-Coursework: Quantum Mechanics · Laser Applications · Condensed Matter Physics · Optical System Design · Computational Physics
+Scientific programming · Numerical methods · Optical modeling · Research software · AI-assisted scientific tools
 
 ---
 
-## Connect
+<div align="center">
 
-- [LinkedIn](https://www.linkedin.com/in/yusuf-berat-ate%C5%9F-71311a378/)
-<!--- [HuggingFace](https://huggingface.co/Fyzkba)
--->
-- 📧 Contact via mail
+*Building tools and exploring computational approaches to scientific problems.*
+
+</div>
