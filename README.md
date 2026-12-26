@@ -6,7 +6,7 @@
 Optics & Photonics · Quantum Sensing · Scientific Computing
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yusuf-berat-a-71311a378)
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Profile-yellow?style=flat-square&logo=huggingface)](https://huggingface.co/Fyzkba)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Profile-yellow?style=flat-square&logo=huggingface)](https://huggingface.co/yusufberatates)
 [![Website](https://img.shields.io/badge/Website-Portfolio-333333?style=flat-square&logo=googlechrome)](https://yusufberatates.github.io)
 
 </div>
